@@ -1,0 +1,2162 @@
+[
+  {
+    "id": "q001",
+    "question": "A strong research question should:",
+    "answers": [
+      "Explain why and when something works",
+      "Ignore assumptions",
+      "Focus only on results",
+      "Be very short"
+    ],
+    "correctAnswerIndex": 0,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q002",
+    "question": "Transparency helps:",
+    "answers": [
+      "Explain bias metrics",
+      "Train faster",
+      "Compare studies",
+      "Hide biases"
+    ],
+    "correctAnswerIndex": 2,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q003",
+    "question": "Model distillation transfers knowledge by:",
+    "answers": [
+      "Clustering outputs",
+      "Reducing dataset size",
+      "Using a teacher-student setup",
+      "Removing layers"
+    ],
+    "correctAnswerIndex": 2,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q004",
+    "question": "Fleiss' kappa is used for:",
+    "answers": [
+      "Binary tasks",
+      "Token labeling",
+      "Multiple annotators",
+      "Classification"
+    ],
+    "correctAnswerIndex": 2,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q005",
+    "question": "Why is formatting important in SFT?",
+    "answers": [
+      "Model must learn output structure",
+      "It removes tokens",
+      "Model must learn the implicit meaning",
+      "It reduces parameters"
+    ],
+    "correctAnswerIndex": 0,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q006",
+    "question": "Baselines are important because:",
+    "answers": [
+      "They remove bias",
+      "They increase loss",
+      "They reduce data",
+      "They provide comparison points"
+    ],
+    "correctAnswerIndex": 3,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q007",
+    "question": "Krippendorff's alpha can handle:",
+    "answers": [
+      "Only binary labels",
+      "Only 2 annotators",
+      "Only regression",
+      "Missing data"
+    ],
+    "correctAnswerIndex": 3,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q008",
+    "question": "What is a key advantage of PPO?",
+    "answers": [
+      "Simplifies tokenization",
+      "Stabilizes training updates",
+      "Reduces dataset size",
+      "Eliminates reward models"
+    ],
+    "correctAnswerIndex": 1,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q009",
+    "question": "What is a key feature of DPO?",
+    "answers": [
+      "Uses only binary-labeled data",
+      "Uses clustering",
+      "Removes need for reward model",
+      "Requires reward model"
+    ],
+    "correctAnswerIndex": 2,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q010",
+    "question": "In Reinforcement Learning, what does the agent optimize?",
+    "answers": [
+      "Dataset size",
+      "Expected reward",
+      "Classification predictions",
+      "Model architecture"
+    ],
+    "correctAnswerIndex": 1,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q011",
+    "question": "What is the main goal of LLM alignment?",
+    "answers": [
+      "To speed up inference",
+      "To align models with pretraining data",
+      "To increase model size",
+      "To align models with human values"
+    ],
+    "correctAnswerIndex": 3,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q012",
+    "question": "What are associative tasks?",
+    "answers": [
+      "Image generation",
+      "Logical reasoning tasks",
+      "Reinforcement learning tasks",
+      "Fact retrieval tasks"
+    ],
+    "correctAnswerIndex": 3,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q013",
+    "question": "Which paradigm describes aligned assistants?",
+    "answers": [
+      "SMART paradigm",
+      "FAST paradigm",
+      "HHH paradigm",
+      "SAFE paradigm"
+    ],
+    "correctAnswerIndex": 2,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q014",
+    "question": "A limitation of multilingual models is:",
+    "answers": [
+      "Uneven language representation",
+      "Single language input only",
+      "No fine-tuning",
+      "Monolingual sentence embeddings"
+    ],
+    "correctAnswerIndex": 0,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q015",
+    "question": "Why are pretrained models fine-tuned?",
+    "answers": [
+      "Reduce complexity",
+      "Remove overfitting",
+      "Reduce training data",
+      "Adapt to specific tasks"
+    ],
+    "correctAnswerIndex": 3,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q016",
+    "question": "Supervised fine-tuning (SFT) focuses on:",
+    "answers": [
+      "Clustering",
+      "General language modeling",
+      "Task-specific behavior",
+      "Tokenization"
+    ],
+    "correctAnswerIndex": 2,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q017",
+    "question": "More training data generally leads to:",
+    "answers": [
+      "Worse performance",
+      "Always better performance",
+      "No change",
+      "Better performance (up to a point)"
+    ],
+    "correctAnswerIndex": 3,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q018",
+    "question": "Distillation allows for:",
+    "answers": [
+      "Larger models with better capabilities",
+      "Higher entropy",
+      "Smaller models with similar capabilities",
+      "Lower entropy"
+    ],
+    "correctAnswerIndex": 2,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q019",
+    "question": "Inter-annotator agreement measures:",
+    "answers": [
+      "Annotators' consistency",
+      "Model performance",
+      "Annotators' efficiency",
+      "Annotators' correctness"
+    ],
+    "correctAnswerIndex": 0,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q020",
+    "question": "Cohen's kappa is used for:",
+    "answers": [
+      "Tokenization",
+      "Regression",
+      "2 annotators",
+      "3+ annotators"
+    ],
+    "correctAnswerIndex": 2,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q021",
+    "question": "What is chain-of-thought prompting?",
+    "answers": [
+      "Providing chaining calls to LLMs",
+      "Using fewer tokens",
+      "Removing context",
+      "Providing step-by-step reasoning"
+    ],
+    "correctAnswerIndex": 3,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q022",
+    "question": "What is test-time compute?",
+    "answers": [
+      "Reducing inference time",
+      "Using multiple outputs to select the best answer",
+      "Compressing models",
+      "Training optimization"
+    ],
+    "correctAnswerIndex": 1,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q023",
+    "question": "Pretraining vs fine-tuning:",
+    "answers": [
+      "Local vs global training",
+      "Supervised vs unsupervised only",
+      "Encoder vs decoder",
+      "General vs task-specific learning"
+    ],
+    "correctAnswerIndex": 3,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q024",
+    "question": "The output of attention is:",
+    "answers": [
+      "Embedding average",
+      "Weighted sum of values",
+      "Random vector",
+      "Maximum token"
+    ],
+    "correctAnswerIndex": 1,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q025",
+    "question": "Why is BERT bidirectional?",
+    "answers": [
+      "It has two objectives",
+      "It processes sequences backward",
+      "It uses both left and right context",
+      "It uses two models"
+    ],
+    "correctAnswerIndex": 2,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q026",
+    "question": "BERT is:",
+    "answers": [
+      "Encoder-based Transformer",
+      "Classification model",
+      "Full Transformer model",
+      "Decoder-only model"
+    ],
+    "correctAnswerIndex": 0,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q027",
+    "question": "What is the purpose of the token [MASK]?",
+    "answers": [
+      "Classify sequences",
+      "Masking the classification label",
+      "Hide tokens during training",
+      "Separate sentences"
+    ],
+    "correctAnswerIndex": 2,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q028",
+    "question": "N-gram language models generate text by:",
+    "answers": [
+      "Sampling the next <end of sentence> tag",
+      "Sampling next word from conditional distribution",
+      "Sampling the next sentence, considering the probability of language",
+      "Predicting full sentences at once"
+    ],
+    "correctAnswerIndex": 1,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q029",
+    "question": "BERT pre-training uses which objective?",
+    "answers": [
+      "Sequence classification",
+      "Topic modeling",
+      "Next-token prediction",
+      "Clustering"
+    ],
+    "correctAnswerIndex": 2,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q030",
+    "question": "In attention, similarity is computed between:",
+    "answers": [
+      "Query and values",
+      "Query and keys",
+      "Values only",
+      "Queries only"
+    ],
+    "correctAnswerIndex": 1,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q031",
+    "question": "Which objective is used in BERT pretraining?",
+    "answers": [
+      "Masked language modeling",
+      "Tokenization of the input sentence",
+      "Next-word prediction",
+      "Single Sentence Classification"
+    ],
+    "correctAnswerIndex": 0,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q032",
+    "question": "What is Next Sentence Prediction?",
+    "answers": [
+      "Predict next word",
+      "Predict if sentence B follows A",
+      "Predict if a sentence is an English sentence",
+      "Predict if a sentence is meaningful"
+    ],
+    "correctAnswerIndex": 1,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q033",
+    "question": "What is masked attention used for?",
+    "answers": [
+      "Normalize embeddings",
+      "Hide future tokens",
+      "Remove dependencies",
+      "Reduce computation"
+    ],
+    "correctAnswerIndex": 1,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q034",
+    "question": "BERT pretraining uses:",
+    "answers": [
+      "Only unlabeled data",
+      "Only Internet data",
+      "Only small datasets",
+      "Only labeled data"
+    ],
+    "correctAnswerIndex": 0,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q035",
+    "question": "Multi-head attention allows:",
+    "answers": [
+      "Single representation",
+      "Fewer parameters",
+      "Different attention patterns",
+      "Lower complexity"
+    ],
+    "correctAnswerIndex": 2,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q036",
+    "question": "How do Transformers handle vanishing gradients?",
+    "answers": [
+      "Dense layers",
+      "Attention masking",
+      "Residual connections and layer normalization",
+      "Dropout layers"
+    ],
+    "correctAnswerIndex": 2,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q037",
+    "question": "What does [SEP] do?",
+    "answers": [
+      "Encodes position",
+      "Acts as a marker that separates sentences",
+      "Is used as the sentence-level representation",
+      "Helps predict tokens"
+    ],
+    "correctAnswerIndex": 1,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q038",
+    "question": "What is the purpose of positional encoding in Transformers?",
+    "answers": [
+      "To normalize positions",
+      "To create the positioning of embedding values",
+      "To introduce order information",
+      "To reduce parameters"
+    ],
+    "correctAnswerIndex": 2,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q039",
+    "question": "In autoregressive models, output is:",
+    "answers": [
+      "Discarded",
+      "Fed back into the next step",
+      "Independent of input",
+      "Random noise"
+    ],
+    "correctAnswerIndex": 1,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q040",
+    "question": "Causal masking ensures that:",
+    "answers": [
+      "Tokens attend only to previous words",
+      "Tokens are independent",
+      "The sequence is reversed",
+      "Tokens attend only to future words"
+    ],
+    "correctAnswerIndex": 0,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q041",
+    "question": "In decoder models, masking ensures:",
+    "answers": [
+      "All tokens are visible",
+      "The next sentence is hidden",
+      "Previous tokens are hidden",
+      "Future tokens are hidden"
+    ],
+    "correctAnswerIndex": 3,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q042",
+    "question": "Why is bidirectionality useful?",
+    "answers": [
+      "It removes tokens",
+      "It reduces parameters",
+      "Context depends on the entire sentence",
+      "It speeds training"
+    ],
+    "correctAnswerIndex": 2,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q043",
+    "question": "Sentiment analysis is typically:",
+    "answers": [
+      "A parsing problem",
+      "A classification problem",
+      "A clustering task",
+      "A generation task"
+    ],
+    "correctAnswerIndex": 1,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q044",
+    "question": "UMass coherence is based on:",
+    "answers": [
+      "Classification loss",
+      "Log co-occurrence counts",
+      "Random sampling",
+      "Embeddings only"
+    ],
+    "correctAnswerIndex": 1,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q045",
+    "question": "Laplace smoothing works by:",
+    "answers": [
+      "Scaling embeddings",
+      "Normalizing tokens",
+      "Adding counts to all events",
+      "Removing rare events"
+    ],
+    "correctAnswerIndex": 2,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q046",
+    "question": "Top-k sampling restricts generation to:",
+    "answers": [
+      "Rare tokens only",
+      "K most probable tokens",
+      "Cumulative probability threshold",
+      "All tokens"
+    ],
+    "correctAnswerIndex": 1,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q047",
+    "question": "Guided decoding is useful when:",
+    "answers": [
+      "We want structured outputs",
+      "We reduce data",
+      "We want to remove tokens",
+      "We train models"
+    ],
+    "correctAnswerIndex": 0,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q048",
+    "question": "A lower cross-entropy indicates:",
+    "answers": [
+      "Better approximation of true distribution",
+      "Larger vocabulary",
+      "Worse approximation of true distribution",
+      "Worse model"
+    ],
+    "correctAnswerIndex": 0,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q049",
+    "question": "Low temperature results in:",
+    "answers": [
+      "More peaked distribution",
+      "Uniform probabilities",
+      "More randomness",
+      "Longer sequences"
+    ],
+    "correctAnswerIndex": 0,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q050",
+    "question": "In generation, [EOS] token signals:",
+    "answers": [
+      "Start of sequence",
+      "Mask token",
+      "Random token",
+      "End of generation"
+    ],
+    "correctAnswerIndex": 3,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q051",
+    "question": "Discriminative models focus on:",
+    "answers": [
+      "Modeling p(x)",
+      "Estimating entropy",
+      "Predicting targets given input",
+      "Generating new data"
+    ],
+    "correctAnswerIndex": 2,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q052",
+    "question": "The output of a language model is:",
+    "answers": [
+      "A cluster ID",
+      "A topic distribution",
+      "A single label",
+      "Probability over vocabulary"
+    ],
+    "correctAnswerIndex": 3,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q053",
+    "question": "Why do we need smoothing?",
+    "answers": [
+      "To speed training",
+      "To remove rare words",
+      "To reduce model size",
+      "To avoid zero probabilities"
+    ],
+    "correctAnswerIndex": 3,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q054",
+    "question": "Greedy decoding selects:",
+    "answers": [
+      "A random token",
+      "The highest probability token",
+      "A uniform sample",
+      "The longest token"
+    ],
+    "correctAnswerIndex": 1,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q055",
+    "question": "Text generation requires:",
+    "answers": [
+      "Clustering words",
+      "Classification labels",
+      "Sampling from a probability distribution",
+      "Tokenization only"
+    ],
+    "correctAnswerIndex": 2,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q056",
+    "question": "In N-gram generation, the next word depends on:",
+    "answers": [
+      "All previous words",
+      "Random sampling",
+      "Last N words",
+      "Last N-1 words"
+    ],
+    "correctAnswerIndex": 3,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q057",
+    "question": "A low-entropy distribution is:",
+    "answers": [
+      "Uniform",
+      "Random",
+      "Peaked and confident",
+      "Flat and uncertain"
+    ],
+    "correctAnswerIndex": 2,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q058",
+    "question": "Cross-entropy measures:",
+    "answers": [
+      "Difference between two distributions",
+      "Token frequency",
+      "The underlying entropy of one distribution",
+      "The entropy of the language model"
+    ],
+    "correctAnswerIndex": 0,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q059",
+    "question": "A limitation of beam search is:",
+    "answers": [
+      "It is too simple and therefore does not explain the underlying factors",
+      "It can be computationally expensive",
+      "It uses no memory",
+      "It ignores the context provided in the data"
+    ],
+    "correctAnswerIndex": 1,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q060",
+    "question": "Chain rule decomposes probability into:",
+    "answers": [
+      "Product of conditional probabilities",
+      "Sum of conditional probabilities",
+      "Maximum likelihood",
+      "Sum of probabilities"
+    ],
+    "correctAnswerIndex": 0,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q061",
+    "question": "One characteristic of natural language is that it:",
+    "answers": [
+      "Is static over time",
+      "Is purely logical",
+      "Does not change across regions",
+      "Changes gradually across generations"
+    ],
+    "correctAnswerIndex": 3,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q062",
+    "question": "Why can increasing N in N-grams significantly increase model complexity?",
+    "answers": [
+      "It forces longer documents",
+      "It removes rare words",
+      "It merges all tokens into one",
+      "It increases the dimensionality of the feature space"
+    ],
+    "correctAnswerIndex": 3,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q063",
+    "question": "Lower perplexity indicates:",
+    "answers": [
+      "Worse model performance",
+      "More randomness",
+      "Higher entropy",
+      "Better model performance"
+    ],
+    "correctAnswerIndex": 3,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q064",
+    "question": "C_v coherence score combines:",
+    "answers": [
+      "Accuracy and recall",
+      "Token counts only",
+      "Gibbs sampling",
+      "NPMI and embeddings"
+    ],
+    "correctAnswerIndex": 3,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q065",
+    "question": "A disadvantage of greedy decoding is:",
+    "answers": [
+      "Lack of diversity in outputs",
+      "High computational cost",
+      "Produces invalid tokens",
+      "Requires labeled data"
+    ],
+    "correctAnswerIndex": 0,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q066",
+    "question": "High temperature results in:",
+    "answers": [
+      "Sharper distribution",
+      "Lower entropy",
+      "More random outputs",
+      "Deterministic output"
+    ],
+    "correctAnswerIndex": 2,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q067",
+    "question": "Top-p differs from top-k because it:",
+    "answers": [
+      "Ignores probabilities",
+      "Uses a probability threshold instead of a fixed count",
+      "Uses limited computational power",
+      "Uses a fixed vocabulary size"
+    ],
+    "correctAnswerIndex": 1,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q068",
+    "question": "Top-p sampling selects tokens based on:",
+    "answers": [
+      "Frequency only",
+      "Cumulative probability threshold",
+      "Fixed number k",
+      "The first p most common tokens"
+    ],
+    "correctAnswerIndex": 1,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q069",
+    "question": "Cutoff date refers to:",
+    "answers": [
+      "Model size",
+      "Tokenizer version",
+      "Loss function",
+      "Training data"
+    ],
+    "correctAnswerIndex": 3,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q070",
+    "question": "A high-entropy distribution is:",
+    "answers": [
+      "Deterministic",
+      "Binary",
+      "Flat and uncertain",
+      "Highly peaked"
+    ],
+    "correctAnswerIndex": 2,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q071",
+    "question": "Beam search improves generation by:",
+    "answers": [
+      "Removing probabilities",
+      "Using embeddings",
+      "Reducing vocabulary size",
+      "Keeping multiple candidate sequences"
+    ],
+    "correctAnswerIndex": 3,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q072",
+    "question": "Why are non-linear activations necessary?",
+    "answers": [
+      "To compute cosine similarity",
+      "To reduce parameter count",
+      "To allow approximation of non-linear functions",
+      "To normalize outputs"
+    ],
+    "correctAnswerIndex": 2,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q073",
+    "question": "Embeddings generalize better than one-hot because:",
+    "answers": [
+      "They use thresholding",
+      "They are random",
+      "They increase dimension",
+      "Similar words have nearby vectors"
+    ],
+    "correctAnswerIndex": 3,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q074",
+    "question": "After training Word2Vec, what is typically extracted?",
+    "answers": [
+      "The loss values",
+      "The projection layer weights",
+      "The input one-hot vectors",
+      "The softmax output probabilities"
+    ],
+    "correctAnswerIndex": 1,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q075",
+    "question": "The distributional hypothesis states that:",
+    "answers": [
+      "All words are independent",
+      "Meaning depends on frequency only within a corpus",
+      "A word's meaning is inferred from its context",
+      "All the possible words are defined by dictionaries"
+    ],
+    "correctAnswerIndex": 2,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q076",
+    "question": "Why fix a random seed in NN training?",
+    "answers": [
+      "To remove gradients",
+      "To ensure reproducible initialization and results",
+      "To increase accuracy of the classification performance",
+      "To reduce embedding size of the embedded representations"
+    ],
+    "correctAnswerIndex": 1,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q077",
+    "question": "Skip-gram may benefit rare words because:",
+    "answers": [
+      "It predicts multiple contexts from each occurrence",
+      "It normalizes all vectors obtained in training",
+      "It reduces vocabulary size of the whole dataset",
+      "It removes common words"
+    ],
+    "correctAnswerIndex": 0,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q078",
+    "question": "Doc2Vec differs from Word2Vec because it:",
+    "answers": [
+      "Learns paragraph-level dense representations",
+      "Learns document-level discrete representations",
+      "Learns document-level dense representations",
+      "Uses no neural network"
+    ],
+    "correctAnswerIndex": 2,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q079",
+    "question": "Word2Vec learns meaningful embeddings because:",
+    "answers": [
+      "Prediction forces learning contextual relations",
+      "It clusters documents",
+      "It memorizes word frequency",
+      "It reduces vocabulary"
+    ],
+    "correctAnswerIndex": 0,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q080",
+    "question": "ReLU is computationally efficient because:",
+    "answers": [
+      "It avoids exponential operations",
+      "It uses cosine similarity",
+      "It reduces parameters",
+      "It normalizes outputs"
+    ],
+    "correctAnswerIndex": 0,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q081",
+    "question": "Document embeddings learned with Doc2Vec can be used for:",
+    "answers": [
+      "Only clustering",
+      "Supervised tasks",
+      "Removing stopwords",
+      "Tokenization"
+    ],
+    "correctAnswerIndex": 1,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q082",
+    "question": "Cosine similarity measures:",
+    "answers": [
+      "Frequency overlap",
+      "The angle between vectors",
+      "Vector length difference",
+      "Euclidean distance only"
+    ],
+    "correctAnswerIndex": 1,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q083",
+    "question": "If embedding dimension is too small, we risk:",
+    "answers": [
+      "Exploding gradients",
+      "Automatic overfitting",
+      "Losing information",
+      "Removing rare words"
+    ],
+    "correctAnswerIndex": 2,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q084",
+    "question": "One-hot word representations are limited because they:",
+    "answers": [
+      "Are negative vectors",
+      "Can encode similarity directly",
+      "Are continuous and dense representations",
+      "Cannot encode similarity directly"
+    ],
+    "correctAnswerIndex": 3,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q085",
+    "question": "Cosine similarity is often preferred because it:",
+    "answers": [
+      "Measures orientation rather than magnitude",
+      "Reduces dimensionality",
+      "Eliminates rare words",
+      "Normalizes embeddings"
+    ],
+    "correctAnswerIndex": 0,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q086",
+    "question": "In CBOW, the training objective is to:",
+    "answers": [
+      "Cluster embeddings",
+      "Predict context words from a target word",
+      "Classify documents",
+      "Predict a target word from its context"
+    ],
+    "correctAnswerIndex": 3,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q087",
+    "question": "Word2Vec vector arithmetic (e.g., king - man + woman) suggests embeddings capture:",
+    "answers": [
+      "Semantic relationships",
+      "Random associations",
+      "Document clusters",
+      "Word frequency"
+    ],
+    "correctAnswerIndex": 0,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q088",
+    "question": "Stacking multiple linear layers without activations results in:",
+    "answers": [
+      "A clustering effect",
+      "An equivalent single linear transformation",
+      "A hierarchical embedding",
+      "A deeper non-linear model"
+    ],
+    "correctAnswerIndex": 1,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q089",
+    "question": "Why fix a random seed in neural network training?",
+    "answers": [
+      "To remove gradients",
+      "To ensure reproducible initialization and results",
+      "To increase classification accuracy",
+      "To reduce embedding size"
+    ],
+    "correctAnswerIndex": 1,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q090",
+    "question": "The projection matrix in Word2Vec is shared across words to:",
+    "answers": [
+      "Reduce vocabulary size",
+      "Remove context",
+      "Avoid softmax",
+      "Ensure a common embedding space"
+    ],
+    "correctAnswerIndex": 3,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q091",
+    "question": "A neural network can be viewed as:",
+    "answers": [
+      "A rule-based inference engine",
+      "A mathematical model for learning representations",
+      "A realistic simulation of biological neurons only",
+      "A clustering method"
+    ],
+    "correctAnswerIndex": 1,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q092",
+    "question": "Tanh differs from sigmoid mainly because it:",
+    "answers": [
+      "Is bounded in (0,1)",
+      "Has no gradient",
+      "Is linear",
+      "Outputs values in (-1,1)"
+    ],
+    "correctAnswerIndex": 3,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q093",
+    "question": "The goal of training a neural network is to:",
+    "answers": [
+      "Maximize vocabulary size",
+      "Minimize the loss function",
+      "Reduce hidden layers",
+      "Remove context from the corpora"
+    ],
+    "correctAnswerIndex": 1,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q094",
+    "question": "Stacking linear layers without activations does not increase expressiveness because:",
+    "answers": [
+      "Gradients vanish",
+      "Linear compositions remain linear",
+      "Loss becomes convex",
+      "Weights are shared"
+    ],
+    "correctAnswerIndex": 1,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q095",
+    "question": "The purpose of an activation function is to:",
+    "answers": [
+      "Reduce vocabulary size",
+      "Introduce non-linearity into the model",
+      "Remove gradients",
+      "Normalize inputs"
+    ],
+    "correctAnswerIndex": 1,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q096",
+    "question": "A 1-layer neural network without activation is equivalent to:",
+    "answers": [
+      "A recurrent network",
+      "A topic model",
+      "A linear transformation",
+      "A non-linear model"
+    ],
+    "correctAnswerIndex": 2,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q097",
+    "question": "A known drawback of ReLU is:",
+    "answers": [
+      "High computational cost",
+      "Output saturation at 1",
+      "Always vanishing gradients",
+      "Dying neurons for negative inputs"
+    ],
+    "correctAnswerIndex": 3,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q098",
+    "question": "A topic is best defined as:",
+    "answers": [
+      "A probability distribution over words",
+      "A cluster of documents",
+      "A dependency graph",
+      "A single keyword"
+    ],
+    "correctAnswerIndex": 0,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q099",
+    "question": "IRBO measures:",
+    "answers": [
+      "Proportion of unique words",
+      "Topic coherence",
+      "Classification accuracy",
+      "Rank-based overlap between topics"
+    ],
+    "correctAnswerIndex": 3,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q100",
+    "question": "In LDA, the number of topics K is:",
+    "answers": [
+      "Always equal to vocabulary size",
+      "Set by the user",
+      "Equal to number of documents",
+      "Learned automatically"
+    ],
+    "correctAnswerIndex": 1,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q101",
+    "question": "Topic coherence measures:",
+    "answers": [
+      "Length of topics words",
+      "Diversity of topic words",
+      "Semantic consistency of topic words",
+      "Grammatical validity of topic words"
+    ],
+    "correctAnswerIndex": 2,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q102",
+    "question": "Sentiment analysis models typically output:",
+    "answers": [
+      "A parse tree",
+      "A classification label",
+      "A dependency graph",
+      "A topic distribution"
+    ],
+    "correctAnswerIndex": 1,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q103",
+    "question": "POS tagging assigns:",
+    "answers": [
+      "A sentiment label",
+      "A semantic topic",
+      "A grammatical category",
+      "A dependency edge"
+    ],
+    "correctAnswerIndex": 2,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q104",
+    "question": "Topics are not stable because:",
+    "answers": [
+      "Vocabulary changes",
+      "Stopwords remain",
+      "LDA is deterministic",
+      "Initialization is random"
+    ],
+    "correctAnswerIndex": 3,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q105",
+    "question": "In binary classification, prediction is usually:",
+    "answers": [
+      "The class with smallest probability",
+      "Always class 1",
+      "The class with highest probability",
+      "The average score"
+    ],
+    "correctAnswerIndex": 2,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q106",
+    "question": "POS tagging can be viewed as:",
+    "answers": [
+      "A regression task",
+      "A ranking task",
+      "A clustering task",
+      "A classification task"
+    ],
+    "correctAnswerIndex": 3,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q107",
+    "question": "Accuracy is problematic when:",
+    "answers": [
+      "Tokens are few",
+      "Model is linear",
+      "Data is balanced",
+      "Data is imbalanced"
+    ],
+    "correctAnswerIndex": 3,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q108",
+    "question": "The goal of pre-training is to:",
+    "answers": [
+      "Cluster documents",
+      "Learn general language patterns",
+      "Learn the classification labels",
+      "Solve a specific task"
+    ],
+    "correctAnswerIndex": 1,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q109",
+    "question": "Accuracy alone is unreliable when:",
+    "answers": [
+      "Data is normalized",
+      "Classes are imbalanced",
+      "There are two classes",
+      "Classes are balanced"
+    ],
+    "correctAnswerIndex": 1,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q110",
+    "question": "In highly imbalanced data, a model predicting only the majority class may achieve:",
+    "answers": [
+      "Low recall always",
+      "Perfect precision",
+      "Zero loss",
+      "Very high accuracy"
+    ],
+    "correctAnswerIndex": 3,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q111",
+    "question": "In binary classification, probabilities must:",
+    "answers": [
+      "Sum to 1",
+      "Be integers",
+      "Be greater than 1",
+      "Sum to zero"
+    ],
+    "correctAnswerIndex": 0,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q112",
+    "question": "A classification model outputs:",
+    "answers": [
+      "A sequence of words",
+      "A token list",
+      "A single integer number",
+      "A probability distribution over classes"
+    ],
+    "correctAnswerIndex": 3,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q113",
+    "question": "What is the output?",
+    "answers": [
+      "\"i ve been in new york\"",
+      "\"I've been in New York!\"",
+      "\"i've been in new york!\"",
+      "\"I'VE BEEN IN NEW YORK!\""
+    ],
+    "correctAnswerIndex": 2,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q114",
+    "question": "Which library is used to perform POS tagging, dependency parsing and NER?",
+    "answers": [
+      "spaCy",
+      "nltk",
+      "pandas",
+      "NumPy"
+    ],
+    "correctAnswerIndex": 0,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q115",
+    "question": "What is Natural Language?",
+    "answers": [
+      "A human communication system",
+      "A programming interface",
+      "A machine-readable code",
+      "A predefined symbolic grammar"
+    ],
+    "correctAnswerIndex": 0,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q116",
+    "question": "The word \"can\" is ambiguous because:",
+    "answers": [
+      "It is informal",
+      "It lacks morphology",
+      "It has high frequency",
+      "It may have different POS tags"
+    ],
+    "correctAnswerIndex": 3,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q117",
+    "question": "Zipf's Law states that:",
+    "answers": [
+      "Frequency is inversely related to rank",
+      "Word frequency increases with rank",
+      "Words appear randomly",
+      "Rare words dominate"
+    ],
+    "correctAnswerIndex": 0,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q118",
+    "question": "In Bag-of-Words:",
+    "answers": [
+      "Word order is ignored",
+      "Sentence boundaries matter",
+      "Word order is encoded",
+      "Syntax is preserved"
+    ],
+    "correctAnswerIndex": 0,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q119",
+    "question": "In spaCy, what does the following code return?",
+    "answers": [
+      "A list of lemmas",
+      "A list of named entities",
+      "The full dependency tree",
+      "A list of dependency labels"
+    ],
+    "correctAnswerIndex": 3,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q120",
+    "question": "Lemmatization differs from stemming because it:",
+    "answers": [
+      "Returns non-existing words",
+      "Returns the base dictionary form",
+      "Splits compound words",
+      "Ignores morphology"
+    ],
+    "correctAnswerIndex": 1,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q121",
+    "question": "In dependency parsing, each word is linked through:",
+    "answers": [
+      "Semantic similarity only",
+      "Directed syntactic relations",
+      "Word frequency",
+      "Random connections"
+    ],
+    "correctAnswerIndex": 1,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q122",
+    "question": "Zipf's Law suggests that:",
+    "answers": [
+      "Long words dominate",
+      "Frequency is random",
+      "A few words are extremely frequent",
+      "All words are equally frequent"
+    ],
+    "correctAnswerIndex": 2,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q123",
+    "question": "Natural language is considered \"natural\" because it:",
+    "answers": [
+      "Evolved organically in human communities",
+      "Emerged from programming standards",
+      "Is mathematically defined",
+      "Is optimized for computation"
+    ],
+    "correctAnswerIndex": 0,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q124",
+    "question": "Merging \"New York\" into \"New_York\" helps to:",
+    "answers": [
+      "Preserve multi-word meaning",
+      "Increase token length",
+      "Reduce sentence count",
+      "Remove entities"
+    ],
+    "correctAnswerIndex": 0,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q125",
+    "question": "Dependency parsing produces:",
+    "answers": [
+      "A bag-of-words vector",
+      "A list of entities",
+      "A tree of syntactic relations",
+      "Word frequencies"
+    ],
+    "correctAnswerIndex": 2,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q126",
+    "question": "Word normalization mainly aims to:",
+    "answers": [
+      "Reduce surface variation",
+      "Encode syntax",
+      "Preserve stylistic variation",
+      "Increase vocabulary size"
+    ],
+    "correctAnswerIndex": 0,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q127",
+    "question": "In Bag-of-Words, the vocabulary is built from:",
+    "answers": [
+      "Only one document",
+      "The training corpus",
+      "The training and test corpus",
+      "The test set only"
+    ],
+    "correctAnswerIndex": 1,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q128",
+    "question": "The dimensionality of a BoW vector equals:",
+    "answers": [
+      "Number of documents",
+      "Number of sentences",
+      "Number of unique words in corpus",
+      "The length of the longest sentence"
+    ],
+    "correctAnswerIndex": 2,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q129",
+    "question": "TF-IDF downweights words that:",
+    "answers": [
+      "Appear in a few documents",
+      "Are long",
+      "Are adjectives",
+      "Appear in many documents"
+    ],
+    "correctAnswerIndex": 3,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q130",
+    "question": "Which type of word receives the smallest TF-IDF weight?",
+    "answers": [
+      "A term rare in all documents",
+      "A term frequent in one document but rare elsewhere",
+      "A term frequent in nearly every document",
+      "A term appearing once in a short text"
+    ],
+    "correctAnswerIndex": 2,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q131",
+    "question": "The \"inverse document frequency\" component helps to:",
+    "answers": [
+      "Downweight frequent words across documents",
+      "Preserve word order",
+      "Reduce rare word weight",
+      "Increase common word weight"
+    ],
+    "correctAnswerIndex": 0,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q132",
+    "question": "Machine learning models require text to be:",
+    "answers": [
+      "Grammar-correct",
+      "Numerically represented",
+      "Alphabetically ordered",
+      "Lowercased"
+    ],
+    "correctAnswerIndex": 1,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q133",
+    "question": "Named Entity Recognition classifies:",
+    "answers": [
+      "All famous entities",
+      "Specific entities into categories",
+      "All nouns",
+      "All names"
+    ],
+    "correctAnswerIndex": 1,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q134",
+    "question": "What does this produce?",
+    "answers": [
+      "\"New York is great\"",
+      "\"New York_is_great\"",
+      "\"New_York is great\"",
+      "\"new_york is great\""
+    ],
+    "correctAnswerIndex": 2,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  },
+  {
+    "id": "q135",
+    "question": "Binary Bag-of-Words assigns 1 when:",
+    "answers": [
+      "A word is positive within the context it appears",
+      "A word appears at least once",
+      "A word appears twice",
+      "A word is not present in the text"
+    ],
+    "correctAnswerIndex": 1,
+    "stats": {
+      "shown": 0,
+      "correct": 0,
+      "wrong": 0
+    }
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "name": "flashcard-nlp",
+  "version": "1.0.0",
+  "description": "Local multiple-choice flashcard trainer for NLP study. No backend, no accounts; progress is stored in the browser.",
+  "type": "module",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
